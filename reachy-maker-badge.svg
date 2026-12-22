@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="196" height="28" viewBox="0 0 196 28" role="img" aria-label="Reachy Mini Bronze Maker">
+  <!-- Card styled after the maker page on pollen-robotics/reachy-mini-makers; head artwork from its badges/bronze.svg -->
+  <defs>
+    <linearGradient id="g_bronze" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0" stop-color="#F6C08F"/>
+      <stop offset="0.55" stop-color="#CD7F32"/>
+      <stop offset="1" stop-color="#8A4A1A"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="194.5" height="26.5" rx="5" fill="#141416" stroke="#CD7F32" stroke-width="1.5"/>
+  <g transform="translate(7 3.5) scale(0.33)">
+    <g stroke-linecap="round" fill="none">
+      <path d="M18 30 L11 7" stroke="#3E1F08" stroke-width="7"/>
+      <path d="M46 30 L53 7" stroke="#3E1F08" stroke-width="7"/>
+      <path d="M18 30 L11 7" stroke="#CD7F32" stroke-width="3.6"/>
+      <path d="M46 30 L53 7" stroke="#CD7F32" stroke-width="3.6"/>
+    </g>
+    <circle cx="11" cy="7" r="4.6" fill="url(#g_bronze)" stroke="#3E1F08" stroke-width="2"/>
+    <circle cx="53" cy="7" r="4.6" fill="url(#g_bronze)" stroke="#3E1F08" stroke-width="2"/>
+    <rect x="4" y="25" width="56" height="36" rx="15" fill="url(#g_bronze)" stroke="#3E1F08" stroke-width="2.6"/>
+    <rect x="24" y="41.5" width="16" height="4" rx="2" fill="#141414"/>
+    <circle cx="21" cy="43.5" r="9" fill="#141414"/>
+    <circle cx="43" cy="43.5" r="9" fill="#141414"/>
+    <circle cx="23.6" cy="40.2" r="2.2" fill="#FFFFFF"/>
+    <circle cx="45.6" cy="40.2" r="2.2" fill="#FFFFFF"/>
+  </g>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="36" y="18.5" font-size="9.5" letter-spacing="0.8" textLength="65" lengthAdjust="spacingAndGlyphs" fill="#A0A0A8">REACHY MINI</text>
+    <text x="106" y="19" font-size="13" font-weight="700" textLength="83" lengthAdjust="spacingAndGlyphs" fill="#F2F2F4">Bronze Maker</text>
+  </g>
+</svg>

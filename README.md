@@ -13,6 +13,9 @@ tags:
  - reachy_mini_python_app
  - reachy_mini_js_app
  - productivity
+reachy_mini_makers:
+  - hf: yozkut
+    discord: "693141258826154074"
 models:
  - onnx-community/yolo26m-ONNX
  - Ultralytics/YOLO26
@@ -31,6 +34,7 @@ Built for the **NVIDIA GTC 2026 Golden Ticket Contest** in partnership with Poll
 [![Demo Video](https://img.shields.io/badge/Watch-Demo-red?style=for-the-badge&logo=youtube)](https://www.linkedin.com/feed/update/urn:li:activity:7420180578961907712/)
 [![Try it Live](https://img.shields.io/badge/Try-Live%20Demo-blue?style=for-the-badge&logo=huggingface)](https://huggingface.co/spaces/yozkut/judgy_reachy_no_phone)
 [![Tech Stack](https://img.shields.io/badge/NVIDIA%20%2B%20Partners-Tech%20Stack-green?style=for-the-badge&logo=nvidia)](#-nvidia-and-partner-technologies-integration)
+[![Reachy Mini Bronze Maker](reachy-maker-badge.svg)](https://huggingface.co/spaces/pollen-robotics/reachy-mini-makers?u=yozkut)
 
 <div align="center">
 
